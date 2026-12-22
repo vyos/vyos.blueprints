@@ -1,5 +1,8 @@
 ---
 # Per-repo CodeRabbit configuration for vyos/vyos.blueprints (Ansible roles collection).
+# Merge with the org baseline in vyos/coderabbit; without this line the file
+# below replaces the baseline entirely.
+inheritance: true
 language: en-US
 reviews:
   profile: chill
